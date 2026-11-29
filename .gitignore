@@ -1,0 +1,16 @@
+# 제출 문서, 원본 자료, 작업 중간 산출물의 로컬 보관 위치
+_local_archive/
+
+# 실행 환경과 생성 파일
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.log
+~$*
